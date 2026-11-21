@@ -143,6 +143,7 @@
 | 735 | [Asteroid Collision](https://leetcode.com/problems/asteroid-collision/description/) | Stack | Java | Medium | 2026-11-08 | [Solution](solutions/stack/0735-asteroid-collision/) |
 | 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii/description/) | Greedy | Java | Medium | 2026-11-11 | [Solution](solutions/greedy/0122-best-time-to-buy-and-sell-stock-ii/) |
 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/) | Trees | Java | Easy | 2026-11-18 | [Solution](solutions/trees/0108-convert-sorted-array-to-binary-search-tree/) |
+| 148 | [Sort List](https://leetcode.com/problems/sort-list/description/) | Linked List | Java | Medium | 2026-11-20 | [Solution](solutions/linked-list/0148-sort-list/) |
 <!-- INDEX:END -->
 
 ## Patterns

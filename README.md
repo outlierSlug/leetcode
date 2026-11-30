@@ -145,6 +145,7 @@
 | 108 | [Convert Sorted Array to Binary Search Tree](https://leetcode.com/problems/convert-sorted-array-to-binary-search-tree/description/) | Trees | Java | Easy | 2026-11-18 | [Solution](solutions/trees/0108-convert-sorted-array-to-binary-search-tree/) |
 | 148 | [Sort List](https://leetcode.com/problems/sort-list/description/) | Linked List | Java | Medium | 2026-11-20 | [Solution](solutions/linked-list/0148-sort-list/) |
 | 427 | [Construct Quad Tree](https://leetcode.com/problems/construct-quad-tree/description/) | Trees | Java | Medium | 2026-11-24 | [Solution](solutions/trees/0427-construct-quad-tree/) |
+| 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/description/) | 1D DP | Java | Medium | 2026-11-30 | [Solution](solutions/dp-1d/0213-house-robber-ii/) |
 <!-- INDEX:END -->
 
 ## Patterns

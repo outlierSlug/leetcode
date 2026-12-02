@@ -148,6 +148,7 @@
 | 118 | [Pascal's Triangle](https://leetcode.com/problems/pascals-triangle/description/) | Multidimensional DP | Java | Easy | 2026-11-30 | [Solution](solutions/dp-2d/0118-pascals-triangle/) |
 | 213 | [House Robber II](https://leetcode.com/problems/house-robber-ii/description/) | 1D DP | Java | Medium | 2026-11-30 | [Solution](solutions/dp-1d/0213-house-robber-ii/) |
 | 337 | [House Robber III](https://leetcode.com/problems/house-robber-iii/description/) | Trees | Java | Medium | 2026-11-30 | [Solution](solutions/trees/0337-house-robber-iii/) |
+| 120 | [Triangle](https://leetcode.com/problems/triangle/description/) | Multidimensional DP | Java | Medium | 2026-12-01 | [Solution](solutions/dp-2d/0120-triangle/) |
 <!-- INDEX:END -->
 
 ## Patterns

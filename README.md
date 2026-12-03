@@ -150,6 +150,7 @@
 | 337 | [House Robber III](https://leetcode.com/problems/house-robber-iii/description/) | Trees | Java | Medium | 2026-11-30 | [Solution](solutions/trees/0337-house-robber-iii/) |
 | 120 | [Triangle](https://leetcode.com/problems/triangle/description/) | Multidimensional DP | Java | Medium | 2026-12-01 | [Solution](solutions/dp-2d/0120-triangle/) |
 | 931 | [Minimum Falling Path Sum](https://leetcode.com/problems/minimum-falling-path-sum/description/) | Multidimensional DP | Java | Medium | 2026-12-01 | [Solution](solutions/dp-2d/0931-minimum-falling-path-sum/) |
+| 63 | [Unique Paths II](https://leetcode.com/problems/unique-paths-ii/description/) | Multidimensional DP | Java | Medium | 2026-12-02 | [Solution](solutions/dp-2d/0063-unique-paths-ii/) |
 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/description/) | Multidimensional DP | Java | Medium | 2026-12-02 | [Solution](solutions/dp-2d/0064-minimum-path-sum/) |
 <!-- INDEX:END -->
 

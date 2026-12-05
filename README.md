@@ -154,6 +154,7 @@
 | 64 | [Minimum Path Sum](https://leetcode.com/problems/minimum-path-sum/description/) | Multidimensional DP | Java | Medium | 2026-12-02 | [Solution](solutions/dp-2d/0064-minimum-path-sum/) |
 | 97 | [Interleaving String](https://leetcode.com/problems/interleaving-string/description/) | Multidimensional DP | Java | Medium | 2026-12-02 | [Solution](solutions/dp-2d/0097-interleaving-string/) |
 | 221 | [Maximal Square](https://leetcode.com/problems/maximal-square/description/) | Multidimensional DP | Java | Medium | 2026-12-02 | [Solution](solutions/dp-2d/0221-maximal-square/) |
+| 123 | [Best Time to Buy and Sell Stock III](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/description/) | Multidimensional DP | Java | Hard | 2026-12-04 | [Solution](solutions/dp-2d/0123-best-time-to-buy-and-sell-stock-iii/) |
 <!-- INDEX:END -->
 
 ## Patterns
